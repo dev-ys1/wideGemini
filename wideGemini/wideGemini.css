@@ -9,5 +9,5 @@
 }
 
 @scope (.md-content > *) {
-  max-width: 95% !important;
+  max-width: none !important;
 }

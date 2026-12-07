@@ -1,4 +1,4 @@
-# wideGemini
+# Wide View for Google Gemini(wideGemini)
 ## 웹에서 사용하는 Gemini의 대답을 넓게 보여줍니다.
 Gemini가 768px 고정폭으로 표시되는 게 아까워서 만들었습니다.
 
